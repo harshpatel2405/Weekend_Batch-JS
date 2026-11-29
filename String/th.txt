@@ -1,0 +1,22 @@
+String 
+------
+sequence of characters 
+
+
+Method	                What It Does	Example (const str = "Hello World")	Result
+includes()             	Checks if a substring exists inside the string.	str.includes("World")	true
+startsWith()             Checks if the string starts with given characters.	str.startsWith("Hello")	true
+endsWith()             	Checks if the string ends with given characters.	str.endsWith("!")	false
+indexOf()             	Finds the first index of a substring (-1 if missing).	str.indexOf("o")	4
+slice()             	Extracts a section of a string (supports negative indexes).	str.slice(0, 5)	"Hello"
+split()             	Breaks a string into an array using a separator.	str.split(" ")	["Hello", "World"]
+replace()             	Replaces the first match of a pattern.	str.replace("l", "x")	"Hexlo World"
+replaceAll()            Replaces all matches of a pattern.	str.replaceAll("l", "x")	"Hexxo Worxd"
+toLowerCase()            Converts all characters to lowercase.	str.toLowerCase()	"hello world"
+toUpperCase()            Converts all characters to uppercase.	str.toUpperCase()	"HELLO WORLD"
+trim()             	    Removes whitespace from both ends of a string.	"  hi  ".trim()	"hi"
+padStart()              Pads the start of a string to reach a target length.	"5".padStart(3, "0")	"005"
+at()             	    Gets the character at an index (allows negative index).	str.at(-1)	"d"
+
+
+NaN , undefined , NULL
