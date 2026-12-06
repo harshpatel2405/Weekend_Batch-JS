@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        // Task : ask a string from user and if it contains the word "Idiot" , replace the word with *
+        let str = prompt("Enter a string : ");
+        let word = "idiot"
+
+        let new_String = str.toLowerCase();
+        let find = new_String.indexOf(word)
+        console.log(find)
+
+        if (find != -1)
+            // new_String = console.log(new_String.replace(word, "*".repeat(word.length)))
+            new_String =new_String.replaceAll(word, "*".repeat(word.length)) // * all occurences
+
+        console.log(new_String)
+
+
+    </script>
+</body>
+
+</html>
