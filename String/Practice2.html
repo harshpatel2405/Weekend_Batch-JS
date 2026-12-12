@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        /*
+1. Email Analysis System
+Create a program that accepts an email address and performs different validations and operations.
+
+Requirements:
+1. Check whether the email contains @.
+2. Check whether the email ends with a valid domain such as .com, .in, or .org.
+3. Check whether there is exactly one @ symbol.
+4. Extract the username.
+5. Extract the domain name.
+6. Display the position of the @ symbol.
+7. Convert the email into lowercase.
+8. Display whether the email is valid or invalid.
+
+output : 
+Input: "Harsh.Patel@Gmail.com"
+
+Output:
+Username: Harsh.Patel
+Domain: Gmail.com
+Position of @: 12
+Formatted Email: harsh.patel@gmail.com
+Status: Valid Email
+        */
+
+        let count = 0;
+        let email = prompt("Enter your email address ")
+        console.log(email)
+
+        for (let i = 0; i < email.length; i++) {
+            if (email[i] == "@") count++;
+        }
+        if (count == 1) {
+
+            if (email.includes(".com") || email.includes(".in") || email.includes(".org")) {
+                let position = email.indexOf("@")
+                console.log("Username : " + email.slice(0, position));
+                console.log("Formatted Email : " + email.toLowerCase());
+                console.log("Domain : " + email.slice(position + 1));
+                console.log("Position of @ : " + position)
+                console.log("Email Status : Valid" )
+            }
+            else {
+                console.log("Domain is not valid")
+            }
+        } else {
+            alert("Enter valid email address")
+        }
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

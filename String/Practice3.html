@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+            2. Text Editor – Find and Replace
+            Create a simple text editor program using JavaScript strings.
+
+            Requirements:
+            1. Accept a paragraph from the user.
+            2. Count the total number of characters.
+            3. Count the total number of words.
+            4. Accept a word that needs to be searched.
+            5. Check whether the word exists in the paragraph.
+            6. Count how many times the word appears.
+            7. Accept a replacement word.
+            8. Replace all occurrences of the searched word.
+            9. Display the updated paragraph.
+
+            Paragraph:
+            "JavaScript is easy. JavaScript is powerful. JavaScript is popular."
+
+            Search Word: "JavaScript"
+            Replace Word: "Python"
+
+            Output:
+            Total Characters: 67
+            Total Words: 9
+            Occurrences: 3
+
+            Updated Paragraph:
+            "Python is easy. Python is powerful. Python is popular."
+        */
+        let para = prompt("Enter a paragraph").trim()
+        console.log(para)
+
+        let target = prompt("search a string").trim()
+        console.log("String to be searched : " + target)
+
+        let length = para.length;
+        console.log("Length : " + length)
+        console.log(target + " in " + para + " : " + para.includes(target))
+
+
+        let count = 0;
+        let a = 0;
+        for (let i = 0; i < length; i++) {
+            a++;
+            if (para[i] == " " && para[i - 1] != " ") count++;
+            // if(para[i] == " " && para[i-1]!=" " && a > 1 )count++;
+        }
+        console.log("Word Count : " + (count + 1))
+
+        if (para.includes(target)) {
+            let new_word = prompt("Enter replaced word ").trim()
+            para = para.replaceAll(target, new_word)
+            console.log("Updated para  : " + para)
+
+        }
+
+    </script>
+</body>
+
+</html>
