@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = []; // * empty array intialisation 
+
+        // * push -- add data at end 
+        num.push(11);
+        num.push(12);
+        num.push(13);
+        console.log(num)
+
+        // * pop -- removes element from end and returns it 
+        let deletedElement = num.pop()
+        console.log(deletedElement)
+        console.log(num)
+
+        // * unshift -- adds data at beginning 
+        num.unshift(99);
+        num.unshift(88);
+        console.log(num)
+
+        // * shift -- removes data from beginning  and returns it 
+        deletedElement = num.shift()
+        console.log(deletedElement)
+        console.log(num)
+
+        // Task : add even numbers in array from 1-30
+        let evenArray = []
+        for (let i = 1; i <= 30; i++) {
+            if (i % 2 == 0) {
+                evenArray.push(i)
+            }
+        }
+        console.log("Even Array (1-30) : " +  evenArray)
+
+
+        let data = [11,11,12,14,,115,1,5,2,4,5,2,11,1,21]
+        // * includes -- check whether an element exists in array or not and returns true and false
+        console.log(data.includes(11))
+        console.log(data.includes(16))
+
+        // * indexOf -- returns first occurence and -1 if data not present 
+        console.log(data.indexOf(11))
+        console.log(data.indexOf(16))
+        
+        // * lastindexOf -- returns last occurence and -1 if data not present 
+        console.log(data.lastIndexOf(11))
+        console.log(data.indexOf(16))
+
+
+    </script>
+</body>
+
+</html>

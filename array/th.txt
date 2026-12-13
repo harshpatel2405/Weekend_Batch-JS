@@ -1,0 +1,18 @@
+Array 
+-----
+homogeneous -- same type 
+heterogeneous -- different types 
+
+array is heterogeneous, allows multiple data formats at once
+symbol : []
+
+int arr[] = {};
+int arr[5];
+
+JS 
+--
+let arr = []
+
+let arr = [10,20,30,40,50]
+
+size is not fixed .. 
