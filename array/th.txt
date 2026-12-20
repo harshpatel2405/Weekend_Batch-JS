@@ -16,3 +16,23 @@ let arr = []
 let arr = [10,20,30,40,50]
 
 size is not fixed .. 
+
+<===============================================>
+let marks = [78, 90, 45, 67, 89, 32, 95, 56, 72, 88];
+
+Perform the following operations:
+1. Calculate total marks.
+2. Calculate average marks.
+3. Find highest marks.
+4. Find lowest marks.
+5. Count students who passed (marks >= 35).
+6. Count students who failed (marks < 35).
+7. Create a new array containing marks above 75.
+8. Find the second-highest marks.
+
+<===============================================>
+Splice 
+------
+add 
+remove 
+update/replace 

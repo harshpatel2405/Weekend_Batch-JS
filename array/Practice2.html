@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        /*
+        let marks = [78, 90, 45, 67, 89, 32, 95, 56, 72, 88];
+
+        Perform the following operations:
+        1. Calculate total marks.
+        2. Calculate average marks.
+        3. Find highest marks.
+        4. Find lowest marks.
+        5. Count students who passed (marks >= 35).
+        6. Count students who failed (marks < 35).
+        7. Create a new array containing marks above 75.
+        8. Find the second-highest marks.
+        */
+        let marks = [78, 90, 45, 67, 89, 32, 95, 56, 72, 88];
+
+        // Calculate total marks
+        let sum = 0;
+        for (let i = 0; i < marks.length; i++) {
+            sum += marks[i];
+        }
+        console.log("Sum : " + sum)
+
+        // Calculate average marks.
+        let avg = sum / marks.length
+        console.log("Average Marks : " + avg)
+
+        //  Find highest and lowest marks.
+        let max = marks[0];
+        let min = marks[0];
+        for (let i = 1; i < marks.length; i++) {
+            if (max < marks[i]) max = marks[i];
+            if (min > marks[i]) min = marks[i];
+        }
+        console.log("Highest Marks : " + max)
+        console.log("Lowest Marks : " + min)
+
+        // Count students who passed (marks >= 35). and students who failed marks <  35
+        let count35 = 0;
+        let countFail = 0;
+        for (let i = 0; i < marks.length; i++) {
+            if (marks[i] >= 35) count35++;
+            if (marks[i] < 35) countFail++;
+        }
+
+        console.log("Count of Student Who Passed  (marks >= 35) : " + count35)
+        console.log("Count of Student Who Failed  (marks < 35) : " + countFail)
+
+        // Create a new array containing marks above 75
+        let distinctMarks = []
+        for (let i = 0; i < marks.length; i++) {
+            if (marks[i] > 75) distinctMarks.push(marks[i])
+        }
+        console.log("Array containing marks above 75 : " + distinctMarks)
+
+
+        // Find the second-highest marks.
+        let largest = -1;
+        let secondLargest = -1;
+
+        // for(let i = 0; i < marks.length;i++)
+        // {
+        //     if(largest < marks[i])
+        //     {
+        //         secondLargest = largest;
+        //         largest = marks[i];
+        //     }else if(secondLargest < marks[i] && marks[i] != largest)
+        //     {
+        //         secondLargest = marks[i];
+        //     }
+        // }
+        for (let i = 0; i<marks.length; i++) {
+            if (marks[i] > secondLargest && marks[i] < max)
+                secondLargest = marks[i];
+        }
+        console.log("Second Largest : " + secondLargest)
+
+    </script>
+</body>
+
+</html>
